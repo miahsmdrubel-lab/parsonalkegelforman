@@ -1,0 +1,6 @@
+{
+  "name": "আমার ডেইলি কেগেল সেশন",
+  "description": "একটি উন্নত ও মিনিমালিস্ট পেলভিক ফ্লোর এবং কেগেল এক্সারসাইজ অ্যাপ যা শারীরিক শক্তি বৃদ্ধি এবং পেশী নিয়ন্ত্রণ উন্নত করতে সাহায্য করে।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
